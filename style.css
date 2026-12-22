@@ -326,7 +326,7 @@ a:hover { color: var(--accent); }
   border-radius: inherit;
 }
 
-.icon-left img { transform: scale(1.2) translateY(4%); }
+.icon-left img { transform: scale(1.2) translate(1%, 4%); }
 
 .icon-left { grid-area: left; }
 .icon-right { grid-area: right; }
