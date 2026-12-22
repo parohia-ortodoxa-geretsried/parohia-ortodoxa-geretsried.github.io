@@ -315,6 +315,8 @@ a:hover { color: var(--accent); }
   border-radius: inherit;
 }
 
+.icon-left img { transform: scale(1.2); }
+
 .icon-left { grid-area: left; }
 .icon-right { grid-area: right; }
 
