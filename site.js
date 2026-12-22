@@ -7,6 +7,9 @@ if (language === 'de') {
   document.querySelectorAll('[data-de]').forEach((element) => {
     element.textContent = element.dataset.de;
   });
+  document.querySelectorAll('[data-de-href]').forEach((element) => {
+    element.href = element.dataset.deHref;
+  });
   document.querySelectorAll('[data-de-label]').forEach((element) => {
     element.setAttribute('aria-label', element.dataset.deLabel);
   });
