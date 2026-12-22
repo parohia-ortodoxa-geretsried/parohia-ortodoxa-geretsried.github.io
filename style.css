@@ -298,6 +298,7 @@ a:hover { color: var(--accent); }
 .icon-frame {
   justify-self: center;
   width: min(100%, 9.5rem);
+  aspect-ratio: .72;
   overflow: hidden;
   padding: .27rem;
   border: 1px solid var(--line);
@@ -309,7 +310,8 @@ a:hover { color: var(--accent); }
 .icon-frame img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   border-radius: inherit;
 }
 
