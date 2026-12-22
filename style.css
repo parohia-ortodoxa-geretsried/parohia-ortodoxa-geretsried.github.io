@@ -1,14 +1,32 @@
+@font-face {
+  font-family: "Lora";
+  src: url("assets/lora-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("assets/lora-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   color-scheme: light;
   --canvas: #fff;
-  --paper: #fcfdff;
-  --ink: #21262d;
-  --muted: #485462;
-  --accent: #263d56;
-  --tint: #edf2f7;
-  --line: #dbe3eb;
-  --accent-line: #b6c4d2;
-  --font: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+  --paper: #fff;
+  --ink: #292722;
+  --muted: #5b5b5b;
+  --accent: #343434;
+  --tint: #eaf3fb;
+  --line: #e7dfd1;
+  --accent-line: #b8cddd;
+  --font: "Lora", serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -21,6 +39,7 @@ body {
   color: var(--ink);
   background: var(--canvas);
   font: 1rem/1.6 var(--font);
+  font-family: var(--font);
 }
 
 main { flex: 1; }
@@ -28,7 +47,7 @@ a { color: inherit; }
 a:hover { color: var(--accent); }
 
 :focus-visible {
-  outline: 2px solid #385d83;
+  outline: 2px solid #789bb7;
   outline-offset: 4px;
 }
 
@@ -99,9 +118,9 @@ a:hover { color: var(--accent); }
 
 .brand-text > span {
   color: var(--muted);
-  font-size: .65rem;
+  font-size: .58rem;
   font-weight: 650;
-  letter-spacing: .15em;
+  letter-spacing: .08em;
   text-transform: uppercase;
 }
 
@@ -170,7 +189,7 @@ a:hover { color: var(--accent); }
   border: 1px solid var(--line);
   border-radius: .45rem;
   background: var(--paper);
-  box-shadow: 0 .65rem 1.5rem #263d561a;
+  box-shadow: 0 .65rem 1.5rem #34312c1a;
 }
 
 .menu-links a {
@@ -200,10 +219,10 @@ a:hover { color: var(--accent); }
   inset: 0;
   width: min(100%, 48rem);
   margin-inline: auto;
+  transform: scale(1.08);
   background:
     linear-gradient(180deg, #fff5, transparent 26% 74%, #fff9),
-    url("assets/capela-geretsried.jpeg") center 55% / cover no-repeat;
-  filter: grayscale(1);
+    url("assets/capela-geretsried.jpeg") center 55% / auto 100% no-repeat;
   opacity: .24;
   mask-image: linear-gradient(90deg, transparent, #000 23% 77%, transparent);
   content: "";
@@ -282,7 +301,7 @@ a:hover { color: var(--accent); }
   border: 1px solid var(--line);
   border-radius: 50% 50% .25rem .25rem / 33% 33% .25rem .25rem;
   background: var(--canvas);
-  box-shadow: 0 .4rem 1.25rem #263d561f;
+  box-shadow: 0 .4rem 1.25rem #34312c1f;
 }
 
 .icon-frame img {
@@ -337,7 +356,7 @@ a:hover { color: var(--accent); }
   padding: 1rem;
   border: 1px solid var(--line);
   border-radius: .4rem;
-  background: var(--paper);
+  background: #fff;
   text-decoration: none;
 }
 
