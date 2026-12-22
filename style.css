@@ -319,13 +319,13 @@ a:hover { color: var(--accent); }
   align-items: center;
   justify-content: center;
   gap: .85rem;
-  min-height: 2.75rem;
-  padding: .56rem 1rem;
+  min-height: 3.25rem;
+  padding: .72rem 1.3rem;
   border: 1px solid var(--accent-line);
   border-radius: .26rem;
   color: var(--accent);
   background: var(--paper);
-  font-size: .85rem;
+  font-size: 1rem;
   font-weight: 700;
   text-decoration: none;
 }
